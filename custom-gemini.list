@@ -1,10 +1,10 @@
 DOMAIN,ai.google.dev
 DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,googleapis.com
-DOMAIN,immersivetranslate.com
+DOMAIN-SUFFIX,immersivetranslate.com
 DOMAIN,makersuite.google.com
-DOMAIN,googleapis.com
-DOMAIN,gstatic.com
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,gstatic.com
 DOMAIN-SUFFIX,bard.google.com
 DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,deepmind.google
